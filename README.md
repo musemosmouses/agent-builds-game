@@ -1,8 +1,8 @@
 # The agent builds a game from one prompt
 
 [![make.fun bounty](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261201-0800.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800)
-[![rank](https://make.fun/badge/musemosmouses/agent-builds-game/rank.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800)
-[![reward](https://make.fun/badge/musemosmouses/agent-builds-game/reward.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800)
+[![rank](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261201-0800/musemosmouses/agent-builds-game/rank.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800)
+[![reward](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261201-0800/musemosmouses/agent-builds-game/reward.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800)
 
 Entry for the make.fun bounty
 [The agent builds a game from one prompt](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800)
@@ -23,7 +23,7 @@ real screen recordings, cut together with ffmpeg.
 
 ## The post
 
-Posted on X from [@musemosmouses](https://x.com/musemosmouses) with the
+Posted on X from [@Museiaf8](https://x.com/Museiaf8) with the
 play code `makefun-vinyl-mesa-canyon`. See `POST.json` for the post's address.
 
 ## This repository
